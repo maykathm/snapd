@@ -1244,6 +1244,8 @@ EOF
             "$TESTSTOOLS"/repack-gadget --gadget-branch 18 --gadget-channel "$GADGET_CHANNEL" --output-snap "$snap" --persistent-journal --tag-features-grub
             EXTRA_FUNDAMENTAL="$EXTRA_FUNDAMENTAL --snap $snap"
         fi
+
+        
     fi
 
     if is_test_target_core_ge 20; then
